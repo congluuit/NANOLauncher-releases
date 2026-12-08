@@ -67,7 +67,7 @@ Danh sách app và game đi kèm từng phiên bản launcher, nên app mới s�
 | [NANO Printer Tool](https://github.com/congluuit/NNPrinterTool) | Quản lý máy in USB lẫn máy in mạng, xem trước rồi in Word, Excel, PowerPoint, PDF hay ảnh. |
 | [NANO System76 Fan](https://github.com/congluuit/NANOSystem76Fan) | Điều khiển quạt cho laptop System76 Adder WS chạy Windows. |
 | [NANO Local AI](https://github.com/congluuit/NANOLocalAI-releases) | Chạy AI ngay trên máy: chat với model local, tạo ảnh, quản lý model, API local tương thích OpenAI và Anthropic. |
-| NANO All Tools | Bộ công cụ xử lý file offline: PDF, ảnh, archive, dữ liệu, audio và video. Chưa phát hành. |
+| [NANO All Tools](https://github.com/congluuit/NANOAllTool-releases) | Bộ công cụ xử lý file offline: PDF, ảnh, archive, dữ liệu, audio và video. Hiện có bản Windows. |
 
 ### Games
 
