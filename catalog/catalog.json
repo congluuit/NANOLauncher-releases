@@ -1,0 +1,562 @@
+{
+  "schema": 1,
+  "publisher": "NANO Dev",
+  "homepage": "https://nanodev.io.vn",
+  "items": [
+    {
+      "id": "nanocast",
+      "name": "NANO Cast",
+      "kind": "app",
+      "summary": "Chiếu màn hình hoặc một cửa sổ lên TV cùng mạng Wi-Fi/LAN, gần như không trễ.",
+      "tags": [
+        "Rust",
+        "Streaming"
+      ],
+      "homepage": "https://cast.nanodev.io.vn/",
+      "source": {
+        "type": "github",
+        "repo": "congluuit/NANOCast",
+        "assets": {
+          "windows-x64": {
+            "pattern": "NANOCast-Setup-*.exe",
+            "installer": "inno"
+          },
+          "macos-universal": {
+            "pattern": "NANOCast-*-macos-universal.dmg",
+            "installer": "dmg"
+          }
+        }
+      },
+      "detect": {
+        "windows": "NANOCast",
+        "macos": "NANOCast"
+      },
+      "cleanup": {
+        "windows": [
+          "%LOCALAPPDATA%\\Programs\\NANOCast",
+          "%APPDATA%\\NANOCast",
+          "%LOCALAPPDATA%\\NANOCast"
+        ],
+        "macos": [
+          "~/Library/Application Support/NANOCast",
+          "~/Library/Caches/NANOCast"
+        ]
+      }
+    },
+    {
+      "id": "nano-multiple-git-gui",
+      "name": "NANO Multiple Git GUI",
+      "kind": "app",
+      "summary": "App Git cho người ôm nhiều tài khoản. Mỗi repo nhớ đúng danh tính commit, SSH key và credential.",
+      "tags": [
+        "Tauri 2",
+        "Rust",
+        "React"
+      ],
+      "source": {
+        "type": "github",
+        "repo": "congluuit/NANOMultipleGitGUI",
+        "assets": {
+          "windows-x64": {
+            "pattern": "NANOMultipleGitGUI_*_x64-setup.exe",
+            "installer": "nsis"
+          },
+          "macos-universal": {
+            "pattern": "NANOMultipleGitGUI_*_universal.dmg",
+            "installer": "dmg"
+          }
+        }
+      },
+      "detect": {
+        "windows": "NANOMultipleGitGUI",
+        "macos": "NANOMultipleGitGUI"
+      },
+      "cleanup": {
+        "windows": [
+          "%LOCALAPPDATA%\\NANOMultipleGitGUI",
+          "%APPDATA%\\io.github.congluuit.nanomultiplegitgui",
+          "%LOCALAPPDATA%\\io.github.congluuit.nanomultiplegitgui",
+          "%APPDATA%\\io.github.nanomgg.nanomultiplegitgui",
+          "%LOCALAPPDATA%\\io.github.nanomgg.nanomultiplegitgui"
+        ],
+        "macos": [
+          "~/Library/Application Support/io.github.congluuit.nanomultiplegitgui",
+          "~/Library/Caches/io.github.congluuit.nanomultiplegitgui",
+          "~/Library/WebKit/io.github.congluuit.nanomultiplegitgui",
+          "~/Library/Logs/io.github.congluuit.nanomultiplegitgui",
+          "~/Library/Preferences/io.github.congluuit.nanomultiplegitgui.plist",
+          "~/Library/Saved Application State/io.github.congluuit.nanomultiplegitgui.savedState",
+          "~/Library/Application Support/io.github.nanomgg.nanomultiplegitgui",
+          "~/Library/Caches/io.github.nanomgg.nanomultiplegitgui",
+          "~/Library/WebKit/io.github.nanomgg.nanomultiplegitgui",
+          "~/Library/Logs/io.github.nanomgg.nanomultiplegitgui",
+          "~/Library/Preferences/io.github.nanomgg.nanomultiplegitgui.plist",
+          "~/Library/Saved Application State/io.github.nanomgg.nanomultiplegitgui.savedState"
+        ]
+      }
+    },
+    {
+      "id": "nanofreedisk",
+      "name": "NANO FreeDisk",
+      "kind": "app",
+      "summary": "Soi ổ đĩa xem dung lượng đi đâu, tìm file rác và file trùng, chỉ dọn thứ an toàn.",
+      "tags": [
+        "Rust",
+        "Tauri"
+      ],
+      "source": {
+        "type": "github",
+        "repo": "congluuit/NANOFreeDisk",
+        "assets": {
+          "windows-x64": {
+            "pattern": "NANOFreeDisk-*-x64-setup.exe",
+            "installer": "nsis"
+          },
+          "macos-universal": {
+            "pattern": "NANOFreeDisk-*-macos-universal.dmg",
+            "installer": "dmg"
+          }
+        }
+      },
+      "detect": {
+        "windows": "NANOFreeDisk",
+        "macos": "NANOFreeDisk"
+      },
+      "cleanup": {
+        "windows": [
+          "%LOCALAPPDATA%\\NANOFreeDisk",
+          "%APPDATA%\\vn.io.nanodev.nanofreedisk",
+          "%LOCALAPPDATA%\\vn.io.nanodev.nanofreedisk",
+          "HKCU\\Software\\NANO (nanodev.io.vn)\\NANOFreeDisk",
+          "HKCU\\Software\\NANOFreeDisk"
+        ],
+        "macos": [
+          "~/Library/Application Support/vn.io.nanodev.nanofreedisk",
+          "~/Library/Caches/vn.io.nanodev.nanofreedisk",
+          "~/Library/WebKit/vn.io.nanodev.nanofreedisk",
+          "~/Library/Logs/vn.io.nanodev.nanofreedisk",
+          "~/Library/Preferences/vn.io.nanodev.nanofreedisk.plist",
+          "~/Library/Saved Application State/vn.io.nanodev.nanofreedisk.savedState",
+          "~/Library/LaunchAgents/vn.io.nanodev.nanofreedisk.plist"
+        ]
+      }
+    },
+    {
+      "id": "nn-printer-tool",
+      "name": "NANO Printer Tool",
+      "kind": "app",
+      "summary": "Quản lý máy in USB lẫn máy in mạng, xem trước rồi in Word, Excel, PowerPoint, PDF hay ảnh.",
+      "tags": [
+        "Tauri 2",
+        "Rust"
+      ],
+      "source": {
+        "type": "github",
+        "repo": "congluuit/NNPrinterTool",
+        "assets": {
+          "windows-x64": {
+            "pattern": "NNPrinterTool_windows-x64.exe",
+            "installer": "nsis"
+          },
+          "macos-arm64": {
+            "pattern": "NNPrinterTool_macos-arm64.dmg",
+            "installer": "dmg"
+          },
+          "macos-x64": {
+            "pattern": "NNPrinterTool_macos-x64.dmg",
+            "installer": "dmg"
+          }
+        }
+      },
+      "detect": {
+        "windows": "NNPrinterTool",
+        "macos": "NNPrinterTool"
+      },
+      "cleanup": {
+        "windows": [
+          "%LOCALAPPDATA%\\NNPrinterTool",
+          "%APPDATA%\\com.nnprintertool.desktop",
+          "%LOCALAPPDATA%\\com.nnprintertool.desktop"
+        ],
+        "macos": [
+          "~/Library/Application Support/com.nnprintertool.desktop",
+          "~/Library/Caches/com.nnprintertool.desktop",
+          "~/Library/WebKit/com.nnprintertool.desktop",
+          "~/Library/Logs/com.nnprintertool.desktop",
+          "~/Library/Preferences/com.nnprintertool.desktop.plist",
+          "~/Library/Saved Application State/com.nnprintertool.desktop.savedState"
+        ]
+      }
+    },
+    {
+      "id": "nano-system76-fan",
+      "name": "NANO System76 Fan",
+      "kind": "app",
+      "summary": "Điều khiển quạt cho laptop System76 Adder WS chạy Windows. Thoát app hay quá nhiệt thì trả quyền cho firmware.",
+      "tags": [
+        "Rust",
+        "Hardware"
+      ],
+      "source": {
+        "type": "github",
+        "repo": "congluuit/NANOSystem76Fan",
+        "assets": {
+          "windows-x64": {
+            "pattern": "S76FanControl-*-setup.exe",
+            "installer": "inno"
+          }
+        }
+      },
+      "detect": {
+        "windows": "S76 Fan Control"
+      },
+      "cleanup": {
+        "windows": [
+          "%APPDATA%\\S76FanControl"
+        ]
+      }
+    },
+    {
+      "id": "nano-local-ai",
+      "name": "NANO Local AI",
+      "kind": "app",
+      "summary": "Chạy AI ngay trên máy: chat với model local, tạo ảnh, quản lý model và API local tương thích OpenAI, Anthropic.",
+      "tags": [
+        "Rust",
+        "Tauri 2",
+        "AI"
+      ],
+      "source": {
+        "type": "github",
+        "repo": "congluuit/NANOLocalAI-releases",
+        "assets": {
+          "windows-x64": {
+            "pattern": "NANOLocalAI_*_x64-setup.exe",
+            "installer": "nsis"
+          },
+          "macos-universal": {
+            "pattern": "NANOLocalAI_*_universal.dmg",
+            "installer": "dmg"
+          }
+        }
+      },
+      "detect": {
+        "windows": "NANOLocalAI",
+        "macos": "NANOLocalAI"
+      },
+      "cleanup": {
+        "windows": [
+          "%LOCALAPPDATA%\\NANOLocalAI",
+          "%APPDATA%\\com.nanolocalai.app",
+          "%LOCALAPPDATA%\\com.nanolocalai.app"
+        ],
+        "macos": [
+          "~/Library/Application Support/NANOLocalAI",
+          "~/Library/Application Support/com.nanolocalai.app",
+          "~/Library/Caches/com.nanolocalai.app",
+          "~/Library/WebKit/com.nanolocalai.app",
+          "~/Library/Logs/com.nanolocalai.app",
+          "~/Library/Preferences/com.nanolocalai.app.plist",
+          "~/Library/Saved Application State/com.nanolocalai.app.savedState"
+        ]
+      }
+    },
+    {
+      "id": "nano-all-tools",
+      "name": "NANO All Tools",
+      "kind": "app",
+      "summary": "Bộ công cụ xử lý file offline: PDF, ảnh, archive, dữ liệu, audio và video, kèm lệnh nano cho script.",
+      "tags": [
+        "Rust",
+        "Tauri 2",
+        "Offline"
+      ],
+      "source": {
+        "type": "github",
+        "repo": "congluuit/NANOAllTool-releases",
+        "assets": {
+          "windows-x64": {
+            "pattern": "NANO-All-Tools_*_x64-setup.exe",
+            "installer": "nsis"
+          }
+        }
+      },
+      "detect": {
+        "windows": "NANO All Tools",
+        "macos": "NANO All Tools"
+      },
+      "cleanup": {
+        "windows": [
+          "%LOCALAPPDATA%\\NANOAllTools",
+          "%LOCALAPPDATA%\\NANO All Tools",
+          "%APPDATA%\\com.nanoalltools.app",
+          "%LOCALAPPDATA%\\com.nanoalltools.app",
+          "HKCU\\Software\\Classes\\*\\shell\\NANOAllTools"
+        ],
+        "macos": [
+          "~/Library/Application Support/NANOAllTools",
+          "~/Library/Application Support/com.nanoalltools.app",
+          "~/Library/Caches/com.nanoalltools.app",
+          "~/Library/WebKit/com.nanoalltools.app",
+          "~/Library/Logs/com.nanoalltools.app",
+          "~/Library/Preferences/com.nanoalltools.app.plist",
+          "~/Library/Saved Application State/com.nanoalltools.app.savedState"
+        ]
+      }
+    },
+    {
+      "id": "nn-server-management",
+      "name": "NANO Server Management",
+      "kind": "app",
+      "summary": "Quản lý server từ máy bàn.",
+      "tags": [
+        "Tauri",
+        "Rust"
+      ],
+      "visibility": "internal",
+      "source": {
+        "type": "none"
+      },
+      "detect": {
+        "windows": "NANO Server Management",
+        "macos": "NANO Server Management"
+      }
+    },
+    {
+      "id": "nn-switch-ai-account",
+      "name": "NANO Switch AI Account",
+      "kind": "app",
+      "summary": "Đổi nhanh giữa nhiều tài khoản AI trên cùng một máy.",
+      "tags": [
+        "Rust",
+        "Windows"
+      ],
+      "visibility": "internal",
+      "source": {
+        "type": "none"
+      }
+    },
+    {
+      "id": "nano-rig-tool",
+      "name": "NANO Rig Tool",
+      "kind": "app",
+      "summary": "Công cụ rig nhân vật.",
+      "tags": [
+        "Desktop"
+      ],
+      "visibility": "internal",
+      "source": {
+        "type": "none"
+      }
+    },
+    {
+      "id": "nano-cinema",
+      "name": "NANO Cinema",
+      "kind": "app",
+      "summary": "Rạp phim NANO trên web.",
+      "tags": [
+        "Web"
+      ],
+      "visibility": "internal",
+      "source": {
+        "type": "none"
+      }
+    },
+    {
+      "id": "nanolol",
+      "name": "NANO LOL",
+      "kind": "game",
+      "summary": "Mini MOBA chơi nhanh trên web, cho những hôm không đủ thời gian leo rank thật.",
+      "tags": [
+        "MOBA",
+        "Web"
+      ],
+      "source": {
+        "type": "web",
+        "url": "https://lol.nanodev.io.vn/"
+      }
+    },
+    {
+      "id": "nano-cozy-game",
+      "name": "NANO Cozy Game",
+      "kind": "game",
+      "summary": "Thị trấn cozy nho nhỏ để thư giãn, đã lên Google Play.",
+      "tags": [
+        "Cozy",
+        "Android"
+      ],
+      "source": {
+        "type": "android",
+        "store": "https://play.google.com/store/apps/details?id=vn.io.nanodev.littlecozytown"
+      }
+    },
+    {
+      "id": "nano-defense",
+      "name": "NANO Defense",
+      "kind": "game",
+      "summary": "Thủ thành co-op tu tiên 1 đến 4 người ngay trên trình duyệt.",
+      "tags": [
+        "Tower Defense",
+        "Co-op",
+        "Web"
+      ],
+      "source": {
+        "type": "web",
+        "url": "https://nntd.nanodev.io.vn/"
+      }
+    },
+    {
+      "id": "nano-than-thoai",
+      "name": "NANO Thần Thoại",
+      "kind": "game",
+      "summary": "Sinh tồn giữa bầy quái thần thoại Hy Lạp. Chơi một mình, thử thách mỗi ngày hoặc đấu trường 10 người.",
+      "tags": [
+        "Survivors",
+        "Multiplayer",
+        "Web"
+      ],
+      "source": {
+        "type": "web",
+        "url": "https://nnsu.nanodev.io.vn/"
+      }
+    },
+    {
+      "id": "nano-pet-legend",
+      "name": "Linh Thú Lĩnh Nam",
+      "kind": "game",
+      "summary": "Thu phục linh thú theo ngũ hành, xếp đội hình rồi đi phiêu lưu.",
+      "tags": [
+        "Godot",
+        "Android"
+      ],
+      "source": {
+        "type": "android",
+        "apk": "https://github.com/congluuit/NANO-Pet-Legend-releases/releases/latest"
+      }
+    },
+    {
+      "id": "nghich-giang-ho",
+      "name": "Nghịch Giang Hồ",
+      "kind": "game",
+      "summary": "Roguelike chém chém kiếm hiệp. Sông chảy một chiều, còn mình thì chơi lại thêm ván nữa.",
+      "tags": [
+        "Roguelike",
+        "Wuxia",
+        "Web"
+      ],
+      "source": {
+        "type": "web",
+        "url": "https://ngh.nanodev.io.vn/"
+      }
+    },
+    {
+      "id": "nguyet-da-sat-thu",
+      "name": "Nguyệt Dạ Sát Thủ",
+      "kind": "game",
+      "summary": "Roguelite hành động góc nhìn từ trên xuống, co-op LAN 4 người qua WebRTC.",
+      "tags": [
+        "Babylon.js",
+        "Web"
+      ],
+      "homepage": "https://github.com/congluuit/NNGameDaNguyetSatThu",
+      "source": {
+        "type": "web",
+        "url": "https://st.nanodev.io.vn/"
+      }
+    },
+    {
+      "id": "nano-tien-nghich",
+      "name": "NANO Tiên Nghịch",
+      "kind": "game",
+      "summary": "Thuận là phàm, nghịch là tiên. Ba ô lưu cho ba con đường tu tiên, có co-op LAN.",
+      "tags": [
+        "Tu tiên",
+        "Co-op",
+        "Web"
+      ],
+      "source": {
+        "type": "web",
+        "url": "https://tn.nanodev.io.vn/"
+      }
+    },
+    {
+      "id": "quan-via-he",
+      "name": "Quán Vỉa Hè",
+      "kind": "game",
+      "summary": "Game làm để chơi với vợ. KPI duy nhất: vợ thắng mới được merge.",
+      "tags": [
+        "Web"
+      ],
+      "source": {
+        "type": "web",
+        "url": "https://qvh.nanodev.io.vn/"
+      }
+    },
+    {
+      "id": "nano-puzzle-town",
+      "name": "NANO Puzzle Town",
+      "kind": "game",
+      "summary": "Đang phát triển.",
+      "tags": [
+        "Puzzle"
+      ],
+      "visibility": "internal",
+      "source": {
+        "type": "none"
+      }
+    },
+    {
+      "id": "nano-spirit-world",
+      "name": "NANO Spirit World",
+      "kind": "game",
+      "summary": "Đang phát triển.",
+      "tags": [
+        "Android"
+      ],
+      "visibility": "internal",
+      "source": {
+        "type": "none"
+      }
+    },
+    {
+      "id": "nano-xep-tran",
+      "name": "NANO Xếp Trận",
+      "kind": "game",
+      "summary": "Đang phát triển.",
+      "tags": [
+        "Strategy"
+      ],
+      "visibility": "internal",
+      "source": {
+        "type": "none"
+      }
+    }
+  ],
+  "revision": 1796702183,
+  "icons": {
+    "nano-all-tools": "5dfcaf4ee9309195c28e18366e94f211dbd8cbd5bcc7ed60db9f6180a4ea7650",
+    "nano-cinema": "f97db261d409b237046feb148939991e09e22f039e94ca23ff2ea36b056a7591",
+    "nano-cozy-game": "cce434efb66c66e6c9b1e54fb12f91b485cee329fd2ab1e4ce8c08100a051ccb",
+    "nano-defense": "f9d172ced1b271e7925b0e794551757134c45430889e8ec1a5cb5b8ae74d796f",
+    "nano-launcher": "b9074ba1fd3ee8714c0e2a11711dbf9a1084a437138274f0dee2363af177f70e",
+    "nano-local-ai": "4e4fff1b9e110e79d7b6b4f2ccd1b3ff4c1642b18c7b242486ce2eaa09db8713",
+    "nano-multiple-git-gui": "1591615a5c82191d2aa89941233f665120548d717c4254f0776c0f020a01509f",
+    "nano-pet-legend": "5a8ded7cd000113cb8f5c0e5faaf74e503f839f7c0601cebf52fd872c6b6a47a",
+    "nano-puzzle-town": "2c6624dc8fd3c94c756800353328125e16d5b7a253718600f34f10ec2f1bc582",
+    "nano-rig-tool": "fec22fb6d5ba64a1407037e4a289ec31bad8f260c5cd3770b866655b8810324d",
+    "nano-spirit-world": "3a4afe256e03b5b416042b3f0e5ff4cc7b2311c6182f4e85f45f85075e2fed27",
+    "nano-system76-fan": "54a5e486cba99604bbf812b1ea92f10b7e905a8d04ab33a5e5d21e3a3074b436",
+    "nano-than-thoai": "f34916b0073983a0e759ed9c1401c0f9382b95f8dab48127b2dfa56eee3e369d",
+    "nano-tien-nghich": "182e9a43784c2fd3fde1101acef7ce700c2d13287e6f1b739257419b04671044",
+    "nano-xep-tran": "1ae3c72ee48c1f83138bcbcca9e4316aa2e477f13f0d3750bd93942b98a1f2af",
+    "nanocast": "1f4e1b9004df2ebb167db4c0bc632546419b8a11e7ba50e00411e0f11c3f5205",
+    "nanofreedisk": "fe29a8e55345cc76fdfe3e3a84cf40a248e3419471cb41d619e43d26a1cc6d24",
+    "nanolol": "96891335c5438bd9ce51409eed65e8c8fd5a4ca6c49a160be6b33a856a845951",
+    "nghich-giang-ho": "3f5cfa1090e485692d744c7b5c1c4bc263ae7f48ead35fdd11088cd1f79c14b7",
+    "nguyet-da-sat-thu": "334fbeb2b0575a0f444fe3255d9d74837a942b1fc0c8406a38bb94732827f4c7",
+    "nn-printer-tool": "2b74cf75d8a900d047a322eff0b1bc3d9a22822b825267fde4232f7a45ab8e44",
+    "nn-server-management": "cd32ee308a025b14dd028c22bd14fa48cf81692a0e5645cf34a965e0ac4a5f86",
+    "nn-switch-ai-account": "5f9c6ba5bdb9b143998828f3961e5b9e231dbea1c5ddad1310ca51aeaf700469",
+    "quan-via-he": "a26463975ea656bda28e6b8f5d7a5e5489ae5eb0f5b0de55082ae03d7351b107"
+  }
+}
