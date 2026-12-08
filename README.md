@@ -53,7 +53,7 @@ Mỗi lần mở, launcher hỏi repo này xem có bản mới không. Có bản
 
 Muốn kiểm tra bằng tay thì vào Cài đặt, mục Launcher, bấm "Kiểm tra bản launcher mới". Tắt "Kiểm tra bản mới khi mở launcher" trong Cài đặt nếu không muốn launcher tự gọi GitHub lúc mở.
 
-Danh sách app và game đi kèm từng phiên bản launcher, nên app mới sẽ xuất hiện sau khi launcher cập nhật.
+Danh sách app và game nằm ở thư mục `catalog/` của repo này. Từ v0.1.3, launcher tải danh sách mới mỗi lần mở, nên app hay game mới hiện ra mà không cần cập nhật launcher. Danh sách có chữ ký số: launcher chỉ nhận bản do NANO Dev ký, icon cũng được kiểm SHA-256, nên không ai sửa được danh sách để trỏ tới bộ cài lạ.
 
 ## Đang có trong launcher
 
