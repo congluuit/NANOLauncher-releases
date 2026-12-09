@@ -352,14 +352,15 @@
     {
       "id": "nano-cinema",
       "name": "NANO Cinema",
-      "kind": "app",
-      "summary": "Rạp phim NANO trên web.",
+      "kind": "game",
+      "summary": "Rạp chiếu 3D để xem YouTube cùng nhau. Khán giả ngồi ghế bằng avatar, đổi áo đội mình cổ vũ, chat và thả hành động meme.",
       "tags": [
-        "Web"
+        "Web",
+        "3D"
       ],
-      "visibility": "internal",
       "source": {
-        "type": "none"
+        "type": "web",
+        "url": "https://nncinema.nanodev.io.vn/"
       }
     },
     {
@@ -493,48 +494,67 @@
       }
     },
     {
-      "id": "nano-puzzle-town",
-      "name": "NANO Puzzle Town",
+      "id": "nano-child-book",
+      "name": "Chibi Sách",
       "kind": "game",
-      "summary": "Đang phát triển.",
+      "summary": "Sách tương tác cho bé 3 đến 10 tuổi. Bé chạm để khám phá, sách tự dẫn dắt và tự nghỉ khi hết giờ đọc.",
       "tags": [
+        "Web",
+        "Android",
+        "Trẻ em"
+      ],
+      "source": {
+        "type": "web",
+        "url": "https://kb.nanodev.io.vn/"
+      }
+    },
+    {
+      "id": "nano-puzzle-town",
+      "name": "NANO Magical City",
+      "kind": "game",
+      "summary": "Dắt nhân vật chibi dạo quanh thị trấn đồ chơi, vào từng ngôi nhà giải đố, kiếm vàng rồi thay đồ.",
+      "tags": [
+        "Web",
         "Puzzle"
       ],
-      "visibility": "internal",
       "source": {
-        "type": "none"
+        "type": "web",
+        "url": "https://laudainn.nanodev.io.vn/"
       }
     },
     {
       "id": "nano-spirit-world",
       "name": "NANO Spirit World",
       "kind": "game",
-      "summary": "Đang phát triển.",
+      "summary": "Chăm thói quen mỗi ngày cùng linh thú trên một hòn đảo nhỏ: uống nước, ngủ đúng giờ, nghỉ giải lao.",
       "tags": [
+        "Web",
         "Android"
       ],
-      "visibility": "internal",
       "source": {
-        "type": "none"
+        "type": "web",
+        "url": "https://nnsw.nanodev.io.vn/"
       }
     },
     {
       "id": "nano-xep-tran",
-      "name": "NANO Xếp Trận",
+      "name": "NANO Loạn Giới",
       "kind": "game",
-      "summary": "Đang phát triển.",
+      "summary": "Xếp tướng trên lưới 3x3, ghép trận pháp theo hình rồi ngồi xem trận đánh tự diễn ra.",
       "tags": [
-        "Strategy"
+        "Web",
+        "Chiến thuật"
       ],
-      "visibility": "internal",
       "source": {
-        "type": "none"
+        "type": "web",
+        "url": "https://nnxh.nanodev.io.vn/"
       }
     }
   ],
-  "revision": 1796702183,
+  "revision": 1796830832,
   "icons": {
     "nano-all-tools": "5dfcaf4ee9309195c28e18366e94f211dbd8cbd5bcc7ed60db9f6180a4ea7650",
+    "nano-child-book": "f478af69425f00ed153e0de15507a4649605c539352d36211457325583287840",
     "nano-cinema": "f97db261d409b237046feb148939991e09e22f039e94ca23ff2ea36b056a7591",
     "nano-cozy-game": "cce434efb66c66e6c9b1e54fb12f91b485cee329fd2ab1e4ce8c08100a051ccb",
     "nano-defense": "f9d172ced1b271e7925b0e794551757134c45430889e8ec1a5cb5b8ae74d796f",
