@@ -340,13 +340,30 @@
       "id": "nano-rig-tool",
       "name": "NANO Rig Tool",
       "kind": "app",
-      "summary": "Công cụ rig nhân vật.",
+      "summary": "Biến hình nhân vật 2D thành nhân vật có xương và chuyển động: tự tách bộ phận, dựng xương, có 11 chuyển động làm sẵn, xuất cho PixiJS, Phaser, Godot.",
       "tags": [
-        "Desktop"
+        "Electron",
+        "2D",
+        "Game dev"
       ],
-      "visibility": "internal",
       "source": {
-        "type": "none"
+        "type": "github",
+        "repo": "congluuit/NANORigTool-releases",
+        "assets": {
+          "windows-x64": {
+            "pattern": "NanoRig-Studio-*-win-x64.exe",
+            "installer": "nsis"
+          }
+        }
+      },
+      "detect": {
+        "windows": "NanoRig Studio"
+      },
+      "cleanup": {
+        "windows": [
+          "%APPDATA%\\NanoRig Studio",
+          "%LOCALAPPDATA%\\nanorig-studio-updater"
+        ]
       }
     },
     {
@@ -551,7 +568,7 @@
       }
     }
   ],
-  "revision": 1796830832,
+  "revision": 1796831770,
   "icons": {
     "nano-all-tools": "5dfcaf4ee9309195c28e18366e94f211dbd8cbd5bcc7ed60db9f6180a4ea7650",
     "nano-child-book": "f478af69425f00ed153e0de15507a4649605c539352d36211457325583287840",
@@ -563,7 +580,7 @@
     "nano-multiple-git-gui": "1591615a5c82191d2aa89941233f665120548d717c4254f0776c0f020a01509f",
     "nano-pet-legend": "5a8ded7cd000113cb8f5c0e5faaf74e503f839f7c0601cebf52fd872c6b6a47a",
     "nano-puzzle-town": "2c6624dc8fd3c94c756800353328125e16d5b7a253718600f34f10ec2f1bc582",
-    "nano-rig-tool": "fec22fb6d5ba64a1407037e4a289ec31bad8f260c5cd3770b866655b8810324d",
+    "nano-rig-tool": "e79c302f804ce1bfbcd1a70ef04dbee2562e7dccd21b9cfb1d1736289f87a221",
     "nano-spirit-world": "3a4afe256e03b5b416042b3f0e5ff4cc7b2311c6182f4e85f45f85075e2fed27",
     "nano-system76-fan": "54a5e486cba99604bbf812b1ea92f10b7e905a8d04ab33a5e5d21e3a3074b436",
     "nano-than-thoai": "f34916b0073983a0e759ed9c1401c0f9382b95f8dab48127b2dfa56eee3e369d",
